@@ -211,9 +211,10 @@ let menu = `*◈ ${user.registered === true ? user.name : `👉 ${usedPrefix}${l
 *│* ╰∙∙∙∙∙∙∙∙∙∙∙∙∙∙∙∙∙ ∙ ∙ ∙ ∙
  `.trim()
     
-const vi = ['https://telegra.ph/file/405daebd4bc0d69e5d165.mp4',
-'https://telegra.ph/file/1d0ad9f79f65f39895b08.mp4',
-'https://telegra.ph/file/c25afc1685b13210ce602.mp4']
+// 👉 PEGA TUS ENLACES DE TELEGRAPH AQUÍ ABAJO (entre las comillas):
+const vi = ['AQUÍ_ENLACE_DE_ALYA_1.mp4',
+'AQUÍ_ENLACE_DE_ALYA_2.mp4',
+'AQUÍ_ENLACE_DE_ALYA_3.mp4']
  
 try {
 await conn.sendMessage(m.chat, { video: { url: vi.getRandom() }, gifPlayback: true, caption: menu,
@@ -225,7 +226,6 @@ forwardedNewsletterMessageInfo: {
 newsletterJid: '120363169294281316@newsletter',
 newsletterName: 'GB - UPDATE 🐈'
 }}}, { quoted: fkontak })
-//await conn.sendMessage(m.chat, { video: { url: vi.getRandom() }, gifPlayback: true, caption: menu, mentions: [m.sender] }, { quoted: fkontak }) 
 } catch (error) {
 console.log(error)
 try {
@@ -252,22 +252,3 @@ let h = isNaN(ms) ? '--' : Math.floor(ms / 3600000)
 let m = isNaN(ms) ? '--' : Math.floor(ms / 60000) % 60
 let s = isNaN(ms) ? '--' : Math.floor(ms / 1000) % 60
 return [h, m, s].map(v => v.toString().padStart(2, 0)).join(':')}
-
-/*await conn.sendMessage(m.chat, { video: { url: vi.getRandom() }, gifPlayback: true, caption: menu,
-contextInfo: {
-mentionedJid: [m.sender],
-isForwarded: true,
-forwardedNewsletterMessageInfo: {
-newsletterJid: '120363169294281316@newsletter',
-newsletterName: "GB - UPDATE ✨",
-serverMessageId: -1
-},
-forwardingScore: 999,
-externalAdReply: {
-title: gt,
-body: wm,
-thumbnailUrl: img2,
-sourceUrl: md,
-mediaType: 1,
-renderLargerThumbnail: false
-}}})*/
