@@ -212,7 +212,7 @@ let menu = `*◈ ${user.registered === true ? user.name : `👉 ${usedPrefix}${l
  `.trim()
     
 // 👉 PEGA TUS ENLACES DE TELEGRAPH AQUÍ ABAJO (entre las comillas):
-const vi = ['AQUÍ_ENLACE_DE_ALYA_1.mp4',
+const vi = ['https://files.catbox.moe/vwomj9.gif',
 'AQUÍ_ENLACE_DE_ALYA_2.mp4',
 'AQUÍ_ENLACE_DE_ALYA_3.mp4']
  
