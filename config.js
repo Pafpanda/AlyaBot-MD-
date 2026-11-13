@@ -121,29 +121,34 @@ global.nnntttt4 = 'https://chat.whatsapp.com/...'
 global.nnntttt5 = 'https://chat.whatsapp.com/...'
 
 // Imágenes locales
-import { readFileSync } from 'fs'
+import { readFileSync, existsSync } from 'fs'
 
-global.menuImage = (() => {
+// Función segura que verifica si el archivo existe antes de leerlo
+const safeRead = (path) => {
   try {
-    return readFileSync('./menu.jpg')
-  } catch (e) {
-    console.log("⚠️ No se encontró menu.jpg, continuando sin la imagen...")
-    return null
-  }
-})()
+    if (existsSync(path)) {
+      return readFileSync(path)
+    }
+  } catch (e) {}
+  return null
+}
 
-global.imagen2 = fs.readFileSync('./src/menu_v2.jpg')
-global.imagen3 = fs.readFileSync('./src/menu_v3.jpg')
-global.imagen4 = fs.readFileSync('./src/menu_v4.jpg')
-global.imagen5 = fs.readFileSync('./src/me.jpg')
-global.imagen6 = fs.readFileSync('./src/menu_v6.jpg')
-global.imagen7 = fs.readFileSync('./src/menu_v7.jpg')
-global.imagen8 = fs.readFileSync('./src/menu_v8.jpg')
-global.imagen9 = fs.readFileSync('./src/menu_v9.jpg')
-global.imagen10 = fs.readFileSync('./src/menu_v10.jpg')
-global.imagen11 = fs.readFileSync('./src/menu_v11.jpg')
-global.imagen12 = fs.readFileSync('./src/menu_v12.jpg')
-global.imagen13 = fs.readFileSync('./src/menu_v13.jpg')
+// Aplicamos la protección a tus imágenes
+global.menuImage = safeRead('./menu.jpg')
+global.imagen2 = safeRead('./src/menu_v2.jpg')
+global.imagen3 = safeRead('./src/menu_3.jpg')
+global.imagen4 = safeRead('./src/menu_4.jpg')
+
+global.imagen5 = safeRead('./src/menu_5.jpg')
+global.imagen6 = safeRead('./src/menu_6.jpg')
+global.imagen7 = safeRead('./src/menu_7.jpg')
+global.imagen8 = safeRead('./src/menu_8.jpg')
+global.imagen9 = safeRead('./src/menu_9.jpg')
+global.imagen10 = safeRead('./src/menu_10.jpg')
+global.imagen11 = safeRead('./src/menu_11.jpg')
+global.imagen12 = safeRead('./src/menu_12.jpg')
+global.imagen13 = safeRead('./src/menu_13.jpg')
+
 
 // Imágenes en la nube
 global.img = 'https://i.imgur.com/AwlLE96.jpeg'
