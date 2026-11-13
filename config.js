@@ -121,7 +121,17 @@ global.nnntttt4 = 'https://chat.whatsapp.com/...'
 global.nnntttt5 = 'https://chat.whatsapp.com/...'
 
 // Imágenes locales
-global.imagen1 = fs.readFileSync('./menu.jpg')
+import { readFileSync } from 'fs'
+
+global.menuImage = (() => {
+  try {
+    return readFileSync('./menu.jpg')
+  } catch (e) {
+    console.log("⚠️ No se encontró menu.jpg, continuando sin la imagen...")
+    return null
+  }
+})()
+
 global.imagen2 = fs.readFileSync('./src/menu_v2.jpg')
 global.imagen3 = fs.readFileSync('./src/menu_v3.jpg')
 global.imagen4 = fs.readFileSync('./src/menu_v4.jpg')
