@@ -174,7 +174,7 @@ global.img21 = 'https://i.imgur.com/3f4Y476.jpeg'
 global.welgata = [ig, yt2, yt2, ig, md]
 global.redesMenu = ['', '', '', '']
 global.gataMenu = [img, img2, img6, img12, img13, img14, img17, img18, img19, img20, img21]
-global.gataImg = [imagen1, imagen2, imagen3, imagen4, imagen5, imagen6, imagen7, imagen8, imagen9, imagen10, imagen11, imagen12, imagen13]
+// global.gataImg = [imagen1, imagen2, imagen3, imagen4, imagen5, imagen6, imagen7, imagen8, imagen9, imagen10, imagen11, imagen12, imagen13]
 global.accountsgb = [canal1, canal2, canal3]
 
 global.multiplier = 60 
