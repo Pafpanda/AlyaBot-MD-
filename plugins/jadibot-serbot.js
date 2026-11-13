@@ -32,8 +32,8 @@ let crm3 = "SBpbmZvLWRvbmFyLmpz"
 let crm4 = "IF9hdXRvcmVzcG9uZGVyLmpzIGluZm8tYm90Lmpz"
 let drm1 = "CkphZGlib3QsIEhlY2hv"
 let drm2 = "IHBvciBAQWlkZW5fTm90TG9naWM"
-let rtx = `${lenguajeGB['smsIniJadi']()}`
-let rtx2 = `${lenguajeGB['smsIniJadi2']()}`
+let rtx = 'Conecta este código QR con WhatsApp para iniciar tu sub-bot.'
+let rtx2 = 'Código de emparejamiento para tu sub-bot:'
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
